@@ -41,7 +41,7 @@
 <h3 align="center">Main Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,sqlite" />
+  <img src="https://skillicons.dev/icons?i=python,linux,sqlite,git,github,vscode" />
 </p>
 
 <p align="center">
