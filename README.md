@@ -15,10 +15,10 @@
 <h1 align="center">My Projects</h1>
 
 <p align="center">
-  <a href="https://github.com/okinnajinn/game-on-python">
+  <a href="https://github.com/Tihomir911/dead.net">
     <img width="400"
-      src="https://github-stats-extended.vercel.app/api/pin/?username=okinnajinn&repo=game-on-python&theme=radical"
-      alt="Alien Invasion Python">
+      src="https://github-stats-extended.vercel.app/api/pin/?username=Tihomir911&repo=dead.net&theme=radical"
+      alt="DEAD.NET">
   </a>
 
   <a href="https://github.com/Tihomir911/mobile-app-11991199">
@@ -29,22 +29,27 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/okinnajinn/game-on-python">Python Game</a>
+  <a href="https://github.com/Tihomir911/dead.net">DEAD.NET</a>
   •
   <a href="https://github.com/Tihomir911/mobile-app-11991199">Android Project</a>
 </p>
 
 <br>
 
-
 <h1 align="center">My Stack</h1>
 
-<h3 align="center">What I use now</h3>
+<h3 align="center">Main Stack</h3>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,kotlin,bash,git,github,vscode,html,css,linux" />
+  <img src="https://skillicons.dev/icons?i=python,linux,sqlite" />
+</p>
+
+<p align="center">
+  Python • Linux • SQLite
 </p>
 
 <h3 align="center">What I want to learn</h3>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,rust,cpp,docker,nodejs" />
 </p>
