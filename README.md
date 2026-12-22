@@ -69,7 +69,7 @@
 </div>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3OWptNXZwcmgzNHpta2JiNmpxYngzdGE3MXowbzltOXc1dTV4MGkwbyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ztpMY1t5VYWlO/giphy.gif" width="50%" />
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3d1Nng4NDEwMW51eTY2ZXp6dmdzb3o5MGI1OHNwYTRjdXJua2p6MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FKCCeUuzL6kOKnYlsc/giphy.gif" width="50%" />
 </div>
 
 
